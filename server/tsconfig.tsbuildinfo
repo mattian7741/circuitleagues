@@ -1,1 +1,0 @@
-{"root":["./src/index.ts","./src/api/index.ts","./src/api/routes.ts","./src/auth/routes.ts","./src/auth/store.ts","./src/database/client.ts","./src/database/schema.ts","./src/middleware/index.ts"],"errors":true,"version":"5.6.3"}

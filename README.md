@@ -1,6 +1,8 @@
 # Circuit Leagues
 
-Foundation for a cross-form-factor web application: desktop browser, desktop Electron, mobile browser, and mobile WebView.
+**Repository:** [github.com/mattian7741/circuitleagues](https://github.com/mattian7741/circuitleagues)
+
+Foundation for a cross-form-factor web application: desktop browser, desktop Electron, mobile browser, and mobile WebView. Includes `client-mvp2` (matchmaking MVP), `server` (FastAPI + Postgres), and product docs under `docs/`.
 
 ## Quick Start
 
